@@ -59,7 +59,7 @@
     "bracketSpacing": false
   },
   "dependencies": {
-    "memoize-one": "^6.0.0"
+    "memoize-one": "^7.0.0"
   },
   "peerDependencies": {
     "react": "^18.2.0",
